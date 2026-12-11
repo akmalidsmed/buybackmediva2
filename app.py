@@ -140,7 +140,10 @@ INITIAL_DATA = [
 {"NO": 	32	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	105-0117	", "DESCRIPTION": "	MIRROR, 1 DIA DOUBLE PEAK, ROHS2	", "QTY": 	5	},
 {"NO": 	33	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	100-7002-790	", "DESCRIPTION": "	ASSY, LIGHT GUIDE, CYNERGY	", "QTY": 	1	},
 {"NO": 	34	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	100-7002-175	", "DESCRIPTION": "	ASSY SHUTTER BEAM BLOCK	", "QTY": 	1	},
-{"NO": 	35	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	659-0613	", "DESCRIPTION": "	O-RING KIT HEAD KIT, FOR 647-1800 HEAD ASSY	", "QTY": 	12	},
+{"NO": 	35	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	659-0613	", "DESCRIPTION": "	O-RING KIT HEAD KIT, FOR 647-1800 HEAD ASSY	", "QTY": 	12,
+"Qty_Buyback": 1, "Status": "Sudah Sebagian",
+        "Tanggal_Buyback": datetime.date(2026, 12, 8), "Catatan": "Untuk Bamed Menteng"	
+},
 {"NO": 	36	, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "	100-7012-052	", "DESCRIPTION": "	HANDPIECE 10 MM	", "QTY": 	1,
 "Qty_Buyback": 1, "Status": "Sudah",
         "Tanggal_Buyback": datetime.date(2026, 10, 21), "Catatan": "Untuk Erha Pondok Indah"	
